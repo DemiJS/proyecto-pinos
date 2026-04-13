@@ -1,0 +1,7 @@
+cradle:
+  stack:
+    - path: "./src"
+      component: "proyecto-pinos:lib"
+
+    - path: "./test"
+      component: "proyecto-pinos:test:proyecto-pinos-test"
